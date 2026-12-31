@@ -243,7 +243,8 @@ from sklearn.metrics import r2_score
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-# Load the combined EM and macro dataset
+# Load the combined EM and macro dataset from a local private copy.
+# The processed CSV is not published in the public repository.
 data = pd.read_csv('../data/combined_em_macro_data.csv', index_col='date', parse_dates=True)
 
 # Separate EM indices and enhanced macro factor data
